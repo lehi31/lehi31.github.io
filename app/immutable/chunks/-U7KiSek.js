@@ -1,0 +1,1 @@
+import{w as s}from"./Di9yJAjk.js";const r="christmas-touch";function n(e){return e==="on"}function i(){const{subscribe:e,set:o,update:c}=s(!1);try{o(n(localStorage.getItem(r)))}catch{}function a(t){try{t?localStorage.setItem(r,"on"):localStorage.removeItem(r)}catch{}}return{subscribe:e,toggle(){c(t=>(a(!t),!t))}}}const l=i();export{l as c};
