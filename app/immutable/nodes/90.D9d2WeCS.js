@@ -1,0 +1,1 @@
+import{r as e}from"../chunks/CJMxHd4J.js";import"../chunks/NZTpNUN0.js";import"../chunks/69_IOA4Y.js";const r=!1,t=({params:o})=>{e(308,`/ward/projects/${o.id}`)},c=Object.freeze(Object.defineProperty({__proto__:null,load:t,ssr:r},Symbol.toStringTag,{value:"Module"}));function p(o){}export{p as component,c as universal};
