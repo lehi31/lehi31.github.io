@@ -1,1 +1,0 @@
-import{C as y,w as u,D as _,F as o,q as t,G as g,I as p,J as i,A as l,z as d,B as m}from"./AMt6JLuE.js";function C(n,r){let s=null,E=t;var a;if(t){s=m;for(var e=g(document.head);e!==null&&(e.nodeType!==p||e.data!==n);)e=i(e);if(e===null)l(!1);else{var f=i(e);e.remove(),d(f)}}t||(a=document.head.appendChild(y()));try{u(()=>r(a),_|o)}finally{E&&(l(!0),d(s))}}export{C as h};
